@@ -1,11 +1,10 @@
 # Hi, I'm Fatema Hamza 👋
 
-**Full-Stack & DevOps Developer** at **Raincode Bahrain**, building and deploying a brand–creator marketplace that connects brands with social media influencers.
+**Full-Stack & DevOps Developer**, building and deploying a brand–creator marketplace that connects brands with social media influencers.
 
 - 🚀 I build web apps end to end, from the API and database to the cloud infrastructure and CI/CD pipelines behind them
 - ☁️ At work: Next.js + FastAPI on AWS (ECS Fargate, CloudFront, Route 53, ALB), infrastructure as code with AWS CDK, CI/CD with GitHub Actions
-- 🦀 I also enjoy systems work in Rust, like an HTTP server from scratch and a multiplayer game over UDP
-- 🎓 Computer Science at the University of Bahrain · Full-stack training at Reboot01
+- 🎓 Computer Science - Cloud Computing at the University of Bahrain · Full-stack training at Reboot01
 - 🌍 Based in Bahrain
 
 ## Skills

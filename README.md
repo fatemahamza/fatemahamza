@@ -1,14 +1,34 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Fatema Hamza
-====================================================================================================================================
+# Hi, I'm Fatema Hamza 👋
 
-Computer Science | Cloud Computing | Web Development
-----------------------------------------------------
+**Full-Stack & DevOps Developer** at **Raincode Bahrain**, building and deploying a brand–creator marketplace that connects brands with social media influencers.
 
-I am a motivated Computer Science student specializing in Cloud Computing and training in Full-Stack Development at Reboot Coding Institute, focused on building a strong foundation in programming and cloud technologies.
+- 🚀 I build web apps end to end, from the API and database to the cloud infrastructure and CI/CD pipelines behind them
+- ☁️ At work: Next.js + FastAPI on AWS (ECS Fargate, CloudFront, Route 53, ALB), infrastructure as code with AWS CDK, CI/CD with GitHub Actions
+- 🦀 I also enjoy systems work in Rust, like an HTTP server from scratch and a multiplayer game over UDP
+- 🎓 Computer Science at the University of Bahrain · Full-stack training at Reboot01
+- 🌍 Based in Bahrain
 
-*   🌍  I'm based in Bahrain
-  ### Skills 
-<p align="left">
-<a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" width="36" height="36" alt="Go" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" alt="Amazon Web Services" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a>
-                    </p>
-                    
+## Skills
+
+**Languages**
+
+![Skills](https://skillicons.dev/icons?i=ts,js,py,go,rust,java,cs,html,css&perline=12)
+
+**Frameworks & Databases**
+
+![Skills](https://skillicons.dev/icons?i=nextjs,react,nodejs,fastapi,django,flask,postgres,sqlite,supabase&perline=12)
+
+**Cloud & DevOps**
+
+![Skills](https://skillicons.dev/icons?i=aws,docker,terraform,ansible,rabbitmq,githubactions,gitlab,linux,bash,git&perline=12)
+
+## Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [localhost](https://github.com/fatemahamza/localhost) | Single-threaded, non-blocking HTTP/1.1 server with CGI, uploads, sessions and virtual hosts | Rust |
+| [multiplayer-fps](https://github.com/fatemahamza/multiplayer-fps) | Maze Wars–style multiplayer shooter, client–server over UDP | Rust, Tokio, Macroquad |
+| [social-network](https://github.com/fatemahamza/social-network) | Facebook-like social network with posts, groups, followers and real-time chat | Go, JavaScript, Docker |
+| [code-keeper](https://github.com/fatemahamza/code-keeper) | CI/CD pipelines on self-hosted GitLab, deploying microservices to AWS staging and production | GitLab CI, Terraform, Ansible, AWS |
+| [rt](https://github.com/fatemahamza/rt) | Ray tracer that renders 3D scenes from scratch | Rust |
+| [smart-road](https://github.com/fatemahamza/smart-road) | Traffic simulation of autonomous cars crossing an intersection without collisions | Rust |
